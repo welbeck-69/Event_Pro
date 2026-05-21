@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">EventPro</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="events.html">Events</a>
+      <a href="services.html">Services</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="users.html">Users</a>
+      <a class="active" href="reports.html">Reports</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <header class="dashboard-topbar">
+      <div><p class="eyebrow">Reports</p><h1>Generate Report</h1></div>
+      <button class="btn btn-primary" type="button" onclick="window.print()">Print Report</button>
+    </header>
+    <section class="panel">
+      <h2>Report Filters</h2>
+      <form class="form report-form">
+        <label>Report Type
+          <select>
+            <option>All Bookings</option>
+            <option>Bookings by Status</option>
+            <option>Revenue Report</option>
+            <option>Popular Services</option>
+          </select>
+        </label>
+        <label>From
+          <input type="date">
+        </label>
+        <label>To
+          <input type="date">
+        </label>
+        <button class="btn btn-secondary" type="button">Preview</button>
+      </form>
+    </section>
+    <section class="stats-grid report-summary">
+      <article class="stat-card"><span>Total Bookings</span><strong>248</strong></article>
+      <article class="stat-card"><span>Revenue</span><strong>₦9.2M</strong></article>
+      <article class="stat-card"><span>Completed</span><strong>142</strong></article>
+      <article class="stat-card"><span>Pending</span><strong>18</strong></article>
+    </section>
+  </main>
+</body>
+</html>

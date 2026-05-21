@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">EventPro</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="events.html">Events</a>
+      <a href="services.html">Services</a>
+      <a href="bookings.html">Bookings</a>
+      <a class="active" href="users.html">Users</a>
+      <a href="reports.html">Reports</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <header class="dashboard-topbar">
+      <div><p class="eyebrow">Management</p><h1>Users</h1></div>
+      <button class="btn btn-primary" type="button">Add User</button>
+    </header>
+    <section class="panel">
+      <div class="panel-header"><h2>Registered Users</h2><input class="search-input" type="search" placeholder="Search users"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Role</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>System Administrator</td><td>admin@eventpro.test</td><td>08000000000</td><td>Admin</td><td><span class="badge completed">Active</span></td></tr>
+            <tr><td>Demo User</td><td>user@eventpro.test</td><td>08100000000</td><td>User</td><td><span class="badge completed">Active</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

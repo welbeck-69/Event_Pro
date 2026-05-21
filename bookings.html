@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Bookings | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">EventPro</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="events.html">Events</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="bookings.html">Bookings</a>
+      <a href="users.html">Users</a>
+      <a href="reports.html">Reports</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <header class="dashboard-topbar">
+      <div><p class="eyebrow">Management</p><h1>Bookings</h1></div>
+      <button class="btn btn-primary" type="button">New Booking</button>
+    </header>
+    <section class="panel">
+      <div class="panel-header"><h2>Booking Requests</h2><input class="search-input" type="search" placeholder="Search bookings"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Client</th><th>Event</th><th>Service</th><th>Date</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>Ada Okafor</td><td>Wedding</td><td>Decoration</td><td>2026-06-12</td><td><span class="badge pending">Pending</span></td><td>Review</td></tr>
+            <tr><td>Daniel Musa</td><td>Conference</td><td>Catering</td><td>2026-06-22</td><td><span class="badge approved">Approved</span></td><td>Update</td></tr>
+            <tr><td>Joy Williams</td><td>Birthday</td><td>Photography</td><td>2026-07-05</td><td><span class="badge completed">Completed</span></td><td>View</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

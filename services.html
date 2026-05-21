@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Services | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">EventPro</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="events.html">Events</a>
+      <a class="active" href="services.html">Services</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="users.html">Users</a>
+      <a href="reports.html">Reports</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <header class="dashboard-topbar">
+      <div><p class="eyebrow">Management</p><h1>Services</h1></div>
+      <button class="btn btn-primary" type="button">Add Service</button>
+    </header>
+    <section class="panel">
+      <div class="panel-header"><h2>Service List</h2><input class="search-input" type="search" placeholder="Search services"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Catering Service</td><td>Food</td><td>₦150,000</td><td><span class="badge completed">Active</span></td></tr>
+            <tr><td>Decoration Service</td><td>Design</td><td>₦120,000</td><td><span class="badge completed">Active</span></td></tr>
+            <tr><td>Photography Service</td><td>Media</td><td>₦100,000</td><td><span class="badge completed">Active</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

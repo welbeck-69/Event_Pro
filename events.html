@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Events | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">EventPro</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="events.html">Events</a>
+      <a href="services.html">Services</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="users.html">Users</a>
+      <a href="reports.html">Reports</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+  <main class="dashboard-main">
+    <header class="dashboard-topbar">
+      <div><p class="eyebrow">Management</p><h1>Events</h1></div>
+      <button class="btn btn-primary" type="button">Add Event</button>
+    </header>
+    <section class="panel">
+      <div class="panel-header"><h2>Event List</h2><input class="search-input" type="search" placeholder="Search events"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title</th><th>Category</th><th>Location</th><th>Price</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Classic Wedding Package</td><td>Wedding</td><td>Lagos</td><td>₦450,000</td><td><span class="badge completed">Active</span></td></tr>
+            <tr><td>Corporate Conference</td><td>Corporate</td><td>Abuja</td><td>₦320,000</td><td><span class="badge completed">Active</span></td></tr>
+            <tr><td>Birthday Celebration</td><td>Social</td><td>Port Harcourt</td><td>₦180,000</td><td><span class="badge pending">Draft</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

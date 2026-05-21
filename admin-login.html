@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="auth-body admin-auth">
+  <main class="auth-shell">
+    <section class="auth-info">
+      <a class="brand" href="index.html">EventPro</a>
+      <h1>Admin Portal</h1>
+      <p>Manage events, services, bookings, users, and reports from one dashboard.</p>
+    </section>
+    <section class="auth-card">
+      <h2>Admin Login</h2>
+      <form action="backend/login.php" method="POST" class="form">
+        <label>Email Address
+          <input type="email" name="email" placeholder="admin@eventpro.test" required>
+        </label>
+        <label>Password
+          <span class="password-field">
+            <input type="password" name="password" placeholder="Enter password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" onclick="event.stopPropagation(); togglePassword(this)"></button>
+          </span>
+        </label>
+        <input type="hidden" name="role" value="admin">
+        <button class="btn btn-primary full-width" type="submit">Login as Admin</button>
+      </form>
+    </section>
+  </main>
+  <script src="assets/js/app.js?v=3"></script>
+</body>
+</html>

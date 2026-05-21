@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Login | EventPro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-info">
+      <a class="brand" href="index.html">EventPro</a>
+      <h1>User Portal</h1>
+      <p>Book event services, track your booking status, and manage your event requests.</p>
+    </section>
+    <section class="auth-card">
+      <h2>User Login</h2>
+      <form action="backend/login.php" method="POST" class="form">
+        <label>Email Address
+          <input type="email" name="email" placeholder="Your E-mail Address" required>
+        </label>
+        <label>Password
+          <span class="password-field">
+            <input type="password" name="password" placeholder="Enter password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" onclick="event.stopPropagation(); togglePassword(this)"></button>
+          </span>
+        </label>
+        <input type="hidden" name="role" value="user">
+        <button class="btn btn-primary full-width" type="submit">Login</button>
+      </form>
+      <p class="form-note">New user? <a class="text-link" href="register.php">Create an account</a>.</p>
+    </section>
+  </main>
+  <script src="assets/js/app.js?v=3"></script>
+</body>
+</html>
